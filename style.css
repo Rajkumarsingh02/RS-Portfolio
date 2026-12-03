@@ -1,0 +1,433 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body {
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(247, 247, 248);
+}
+#main #sec1{
+    height: 100%;
+    width: 100%;
+    /* background-color: rgb(253, 175, 7); */
+}
+#sec1 #nev{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 100px;
+    height: 10%;
+    width: 100%;
+    position: fixed;
+    background-color: rgba(71, 69, 73, 0.671);
+}
+#nev #logo{
+    display: flex;
+     align-items: center;
+     gap: 6px;
+     font-size: 23px;
+    width: 290px;
+    height: 100%;
+    /* background-color: rgb(241, 148, 8); */
+}
+#logo #cir {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: aliceblue;
+    border: 4px solid rgb(253, 252, 252);
+    background-color: rgb(35, 34, 36);
+}
+#logo h4{
+    font-size: 22px;
+    color: azure;
+}
+#nev #btn{
+      display: flex;
+     justify-content: center;
+     align-items: center;
+    width: 140px;
+    height: 70%;
+    background-color: rgb(10, 10, 10);
+    border-radius: 50px;
+}
+#btn a{
+    text-decoration: none;
+    color: azure;
+}
+#sec1 #main-cont{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 0px 100px;
+    width: 100%;
+    height: 100%;
+    /* background-color: rgb(240, 128, 128); */
+}
+#main-cont #top{
+    display: flex;
+    gap: 10px; 
+    width: 100%;
+    height: 80%;
+    /* background-color: burlywood; */
+}
+#top #left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+     width: calc(100%/3);
+    height: 100%;
+    /* background-color: aqua; */
+}
+#top #left h3{
+    font-size: 25px;
+     
+}
+#top #left h1{
+    font-size: 50px;
+}
+#top #left p{
+    font-size: 15px;
+}
+ 
+#left #button{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0px 20px;
+    width: 200px;
+    height: 60px;
+    background-color: black;
+    border-radius: 50px;
+}
+#button a{
+    font-size: 17px;
+    color: rgb(250, 252, 252);
+    text-decoration: none;
+}
+#button #icon{
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: azure;
+}
+#top #senter{
+    border-bottom-left-radius: 250px;
+     border-bottom-right-radius: 250px;
+     width: 40%;
+    height: 100%;
+    background-image: url( /WhatsApp\ Image\ 2026-11-29\ at\ 9.43.41\ AM.jpeg);
+    background-size: cover;
+    
+}
+#top #right{
+    display: flex;
+    justify-content: end;
+     align-items: center;
+     width: calc(100%/3);
+    height: 100%;
+    /* background-color: rgb(118, 228, 74); */
+}
+#right #right-text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 35%;
+    height: 60%;
+    /* background-color: aqua; */
+}
+#right-text .abut-you{
+    display: flex;
+     flex-direction: column;
+     
+     align-items: end;
+    font-size: 20px;
+    width: 100%;
+    height: 25%;
+    /* background-color: rgb(248, 191, 2); */
+}
+#right-text .abut-you h1{
+    font-size: 30px;
+}
+#right-text .abut-you p{
+    font-size: 15px;
+}
+#main-cont #buttom{
+    display: flex;
+    gap: 50px;
+    width: 100%;
+    height: 20%;
+    /* background-color: blue; */
+    
+}
+#buttom .cards{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: calc(100%/4);
+    height: 100%;
+    /* background-color: green; */
+}
+#buttom .cards h1{
+    font-size: 20px;
+}
+#buttom .cards p{
+    font-size: 15px;
+}
+
+ /* //sec2// */
+ 
+ #main #sec2{
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+     justify-content: center;
+    padding: 0px 100px;
+    width: 100%;
+    height: 80%;
+    /* background-color: rgb(216, 172, 172); */
+ }
+ #sec2 #trust{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    /* background-color: aqua; */
+ }
+ #sec2 #brands{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 35%;
+    border: 1px solid grey;
+    /* background-color: blue; */
+ }
+#brands #top{
+    display: flex;
+    border-bottom: 1px solid gray;
+    width: 100%;
+    height: 50%;
+    /* background-color: blueviolet; */
+}
+#brands #bottum{
+    display: flex;
+    width: 100%;
+    height: 50%;
+     /* background-color: brown; */
+}
+#brands .brands-name{
+    display: flex;
+    align-items: center;
+     justify-content: center;
+     gap: 10px;
+     width: 25%;
+     height: 100%;
+     color: grey;
+     /* background-color: green; */
+     border-right: 1px solid grey;
+}
+ #brands .brands-name i{
+    font-size: 25px;
+ }
+ #brands .brands-name h1{
+    font-size: 20px;
+ }
+   
+/* sec3 */
+#main #sec3{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 100px;
+    gap: 50px;
+    width: 100%;
+    height: 100%;
+    /* background-color: coral; */
+}
+#sec3 .project-1{
+    display: flex;
+    gap: 5%;
+    width: 100%;
+    height: 50%;
+    /* background-color: aqua; */
+}
+.project-1 #project-img{
+    width: 40%;
+    height: 100%;
+    background-image: url(./live\ p6\ .png);
+    background-position: center;
+    background-size: cover;
+}
+.project-1 #project-txt{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 55%;
+    height: 100%;
+    /* background-color: blueviolet; */
+}
+#sec3 #prj-2{
+    flex-direction: row-reverse;
+}
+#project-txt #button{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0px 20px;
+    width: 200px;
+    height: 60px;
+    background-color: black;
+    border-radius: 50px;
+}
+#button a{
+    font-size: 17px;
+    color: rgb(250, 252, 252);
+    text-decoration: none;
+}
+#button #icon{
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: azure;
+}
+.project-1 #project-txt h1{
+    font-size: 45px;
+}
+.project-1 #project-txt p{
+    font-size: 16px;
+}
+
+
+/* sec4 */
+#main #sec4{
+     display: flex;
+     gap: 100PX;
+    padding: 50px 100px;
+    width: 100%;
+    height: 80%;
+    /* background-color: aqua; */
+}
+#sec4 #heding-text{
+    width: 50%;
+    height: 100%;
+    /* background-color: blueviolet; */
+}
+#sec4 #about-you{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 50%;
+    height: 100%;
+    /* background-color: brown; */
+}
+#sec4 #heding-text h1{
+    font-size: 75px;
+}
+#sec4 #about-you h1{
+    font-size: 35px;
+}
+#sec4 #about-you p{
+    font-size: 20px;
+}
+
+
+      /* sec5 */
+ #main #sec5{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 100px;
+    width: 100%;
+    height: 80%;
+    /* background-color: blanchedalmond; */
+ }
+ #sec5 #txt{
+    width: 45%;
+    height: 100%;
+    /* background-color: red; */
+ }
+ #txt #form-txt{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    height: 20%;
+    /* background-color: white; */
+ }
+ #form-txt h1{
+    font-size: 45px;
+ }
+ #form-txt p{
+    font-size: 15px;
+ }
+ #txt #form-img{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 80%;
+    /* background-color: blue; */
+ }
+ #form-img img{
+   width: 280px;
+ }
+  #sec5 #form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45%;
+    height: 100%;
+    /* background-color: rgb(248, 140, 140); */
+ }
+#form form{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+     width: 400px;
+     height: 80%;
+     /* background-color: blueviolet; */
+ }
+ #form .detle{
+    width: 100%;
+    height: 20%;
+    /* background-color: aqua; */
+ }
+ #form form label{
+    font-size: 30px;
+ }
+form input{
+    width: 100%;
+    height: 50px;
+  padding: 20px;
+}
+form textarea{
+    width: 100%;
+    height: 100px;
+    padding: 20px;
+}
+form ::placeholder{
+    font-size: 20px;
+}
+form button{
+    width: 100%;
+    height: 30px;
+    background-color: rgb(41, 39, 39);
+    color: aliceblue;
+    font-size: 20px;
+}
